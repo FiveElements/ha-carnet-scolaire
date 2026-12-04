@@ -11,7 +11,7 @@ version: 2
 #   move only the first, and the tests would run against a version the
 #   integration does not install.
 # - `pytest-homeassistant` is pinned to the declared floor: its version is
-#   Home Assistant's, and it carries 2026.11, hacs.json's minimum. Raising it
+#   Home Assistant's, and it carries 2026.12, hacs.json's minimum. Raising it
 #   would silently stop testing that floor -- see requirements_test.txt.
 #
 # Ignoring them here only stops version-update pull requests: a security

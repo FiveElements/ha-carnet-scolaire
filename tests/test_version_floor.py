@@ -37,7 +37,7 @@ ROOT = Path(__file__).resolve().parents[1]
 BLUEPRINTS = ROOT / "blueprints" / "automation" / "carnet_scolaire"
 
 #: The pin line in ``requirements_test.txt``, whatever version it names -- a
-#: beta (``2026.11.0b6``) included, for the weeks the harness of a new floor
+#: beta (``2026.12.0b6``) included, for the weeks the harness of a new floor
 #: exists only as one.
 _PIN = re.compile(
     r"^pytest-homeassistant==(?P<version>[0-9.]+(?:b[0-9]+)?)$", re.MULTILINE

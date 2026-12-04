@@ -42,9 +42,6 @@ jobs:
         run: |
           python -m pip install uv==0.13.6
           uv pip install --system -r requirements_test.txt
-          # Same temporary override as the gated test row: type-check against
-          # the released floor, not the beta the harness pins.
-          uv pip install --system "homeassistant==$(python -c 'import json; print(json.load(open("hacs.json"))["homeassistant"])')"
 
       - name: ruff check
         run: ruff check --output-format=github .
@@ -64,8 +61,8 @@ jobs:
         include:
           # The pinned baseline carries the coverage gate; the floating row
           # catches upstream breakage early without blocking on it.
-          - ha-version: "2026.11"
-            pytest-ha: "2026.11.0b6"
+          - ha-version: "2026.12"
+            pytest-ha: "2026.12.0"
             gate: true
           - ha-version: "latest"
             pytest-ha: ""
@@ -96,13 +93,6 @@ jobs:
         run: |
           python -m pip install uv==0.13.6
           uv pip install --system -r requirements_test.txt
-          # TEMPORARY, while the harness for the floor exists only as a beta
-          # (requirements_test.txt pins 2026.11.0b6): put the released Home
-          # Assistant under it, so the floor exercised is the one hacs.json
-          # promises and the check below stays strict. The harness's
-          # exact pin conflicts with it; that is expected. Remove this
-          # line once requirements_test.txt pins pytest-homeassistant==2026.11.0.
-          uv pip install --system "homeassistant==$(python -c 'import json; print(json.load(open("hacs.json"))["homeassistant"])')"
 
       - name: Install dependencies (latest)
         if: matrix.pytest-ha == ''

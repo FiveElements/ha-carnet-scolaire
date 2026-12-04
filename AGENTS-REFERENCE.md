@@ -54,13 +54,12 @@ Use a prebuilt Docker image (build once — the HA test stack is large):
 
 ```bash
 MSYS_NO_PATHCONV=1 docker run --rm -v "C:/project/ai-project/carnet-scolaire/ha-carnet-scolaire:/work" -w /work \
-  ha-pronote-test-2026.11.0 python -m pytest tests -q --no-header --show-capture=no
+  ha-pronote-test-2026.12.0 python -m pytest tests -q --no-header --show-capture=no
 ```
 
-`ha-pronote-test-2026.11.0` is the **floor** image (HA 2026.11.0 under
-`pytest-homeassistant==2026.11.0b6`, plus `mypy` and `ruff`): `python:3.14`
-plus `requirements_test.txt`, then `pip install homeassistant==2026.11.0` over
-the beta harness exactly as `validate.yml` does.
+`ha-pronote-test-2026.12.0` is the **floor** image (HA 2026.12.0 under
+`pytest-homeassistant==2026.12.0`, plus `mypy` and `ruff`): `python:3.14`
+plus `requirements_test.txt`, exactly as `validate.yml` installs it.
 `pytest-homeassistant` is the official harness, released from
 home-assistant/core under HA's own version number. Never install it beside
 `pytest-homeassistant-custom-component` — their fixtures overlap. `MSYS_NO_PATHCONV=1` and the absolute path are

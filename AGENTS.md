@@ -68,7 +68,7 @@ mkdocs build --strict                                      # needs requirements_
 
 ```bash
 MSYS_NO_PATHCONV=1 docker run --rm -v "C:/project/ai-project/carnet-scolaire/ha-carnet-scolaire:/work" -w /work \
-  ha-pronote-test-2026.11.0 python -m pytest tests -n auto -q --no-header --show-capture=no
+  ha-pronote-test-2026.12.0 python -m pytest tests -n auto -q --no-header --show-capture=no
 ```
 
 Never add `-p no:logging` (removes `caplog`). `-p no:pytest_homeassistant` runs the
@@ -82,12 +82,11 @@ then alphabetical.
 
 **Version floor = one number in 21 files:** `hacs.json` ⇄ the
 `requirements_test.txt` pin ⇄ the gated row of `validate.yml` ⇄ 18 blueprint
-`min_version`. Currently **2026.11.0** /
-`pytest-homeassistant==2026.11.0b6` (official harness; never install it beside
-`pytest-homeassistant-custom-component`). While the floor's harness is a beta,
-CI installs the released `homeassistant` over it — drop that line once
-`pytest-homeassistant==2026.11.0` exists (look it up with `--pre`: the newest
-final under that name is an unrelated `0.1.3`). `tests/test_version_floor.py`
+`min_version`. Currently **2026.12.0** /
+`pytest-homeassistant==2026.12.0` (official harness; never install it beside
+`pytest-homeassistant-custom-component`). Look a harness up with `--pre` (the
+newest final under that name is an unrelated `0.1.3`); if the new floor's
+harness is still a beta, install the released `homeassistant` over it in CI. `tests/test_version_floor.py`
 holds all 21 and CI checks the installed HA equals `hacs.json`. Raise it by
 running the new socle green first, then moving the declaration.
 
