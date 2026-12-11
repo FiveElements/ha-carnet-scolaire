@@ -68,7 +68,7 @@ verbatim :
 ```bash
 MSYS_NO_PATHCONV=1 docker run --rm --name <nom-unique> \
   -v "C:/project/ai-project/carnet-scolaire/ha-carnet-scolaire:/work" -w /work \
-  ha-pronote-test-2026.12.0 <commande>
+  ha-pronote-test-2026.12.2 <commande>
 ```
 
 Les deux commandes :
@@ -79,7 +79,7 @@ python -m pytest tests --cov=custom_components/carnet_scolaire --cov-branch --co
 ```
 
 `MSYS_NO_PATHCONV=1` et le chemin absolu sont requis sous Git Bash, sinon MSYS
-réécrit `/work`. `ha-pronote-test-2026.12.0` est l'image **plancher**.
+réécrit `/work`. `ha-pronote-test-2026.12.2` est l'image **plancher**.
 
 **N'ajoutez jamais `-p no:logging`** : ce plugin fournit `caplog`, et de
 nombreux tests assertent sur des enregistrements de journal ; le retirer ne
