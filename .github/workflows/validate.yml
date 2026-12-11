@@ -62,7 +62,7 @@ jobs:
           # The pinned baseline carries the coverage gate; the floating row
           # catches upstream breakage early without blocking on it.
           - ha-version: "2026.12"
-            pytest-ha: "2026.12.0"
+            pytest-ha: "2026.12.2"
             gate: true
           - ha-version: "latest"
             pytest-ha: ""

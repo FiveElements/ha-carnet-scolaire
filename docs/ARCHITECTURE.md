@@ -2140,7 +2140,7 @@ proposition demande.
 
 La matrice de test comporte deux lignes : la référence épinglée
 (`pytest-homeassistant`, dont la version est celle de Home Assistant : le
-plancher **2026.12.0**) qui **porte le portail de couverture**, et une ligne flottante
+plancher **2026.12.2**) qui **porte le portail de couverture**, et une ligne flottante
 `latest` qui attrape une rupture amont tôt **sans bloquer** dessus.
 
 Le choix de l'épingle n'est pas « une version récente » mais **exactement le

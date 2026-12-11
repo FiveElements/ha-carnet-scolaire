@@ -12,7 +12,7 @@
 # the claim in hacs.json unbacked -- which is the only failure mode a version
 # floor has. The matrix in validate.yml tests the floating latest alongside it,
 # tolerating its failure.
-pytest-homeassistant==2026.12.0
+pytest-homeassistant==2026.12.2
 
 # The new harness no longer brings pytest-cov, which the coverage gate needs.
 pytest-cov
