@@ -51,7 +51,7 @@ carte « limiteur », qui remonte toute seule jusqu'à l'appareil du compte. C'e
 délibéré, et c'est ce qui les rend insensibles à un renommage de l'enfant : elles
 retrouvent chaque entité par sa clé technique stable, pas par son identifiant.
 Le dépôt est un dépôt personnalisé HACS de catégorie **Lovelace**, et il demande
-Home Assistant 2026.9.0 comme l'intégration.
+Home Assistant 2026.12.2 comme l'intégration.
 
 L'installation, l'ajout d'une carte et le cas d'un tableau de bord en mode YAML
 sont décrits chez eux ; il n'y a pas de raison de le redire ici.

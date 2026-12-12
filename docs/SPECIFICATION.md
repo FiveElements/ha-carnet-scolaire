@@ -3,7 +3,7 @@
 | | |
 | --- | --- |
 | **Domaine** | `carnet_scolaire` |
-| **Cible** | Home Assistant 2026.12 ou supérieur |
+| **Cible** | Home Assistant 2026.12.2 ou supérieur |
 | **Dépendance** | `pronotepy == 2.15.7` (épinglée) |
 | **Distribution** | HACS, dépôt personnalisé |
 
