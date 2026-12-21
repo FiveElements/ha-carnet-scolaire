@@ -36,8 +36,8 @@ pytest-xdist
 # `qr_code`. That message is a guess, not a finding, and it cost most of a day:
 # no key derivation can unpad a string that was never ciphertext.
 pronotepy==2.15.7
-ruff==0.17.6
-mypy==2.4.1
+ruff==0.17.8
+mypy==2.5.0
 
 # `hardened_client.py` subclasses `requests.Session` to inject the HTTP timeout
 # pronotepy never sets. Without the stubs, `mypy --strict` reports the base
